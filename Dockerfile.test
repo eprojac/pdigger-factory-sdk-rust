@@ -7,7 +7,7 @@
 #   docker run --rm --network none pdigger-factory-sdk-rust-test
 #
 # (`make test` does both.)
-FROM rust:1.100.0-bookworm AS toolchain
+FROM rust:1.100.1-bookworm AS toolchain
 # Line tables only (file and line in a backtrace, no variables): the test and example binaries each
 # link every dependency, and with full debug information the image is 13 GB, more than a CI runner's
 # free disk. Set here, the build and `docker run` use the same profile, so nothing is rebuilt.
